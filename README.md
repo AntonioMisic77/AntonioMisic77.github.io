@@ -12,4 +12,4 @@ Building Agentic AI systems that can think, reason, and act on their own.
 
 🌐 **Find me online:** 
 
-[GitHub](https://github.com/AntonioMisic77) • [LinkedIn](https://www.linkedin.com/in/antonio-misic77/) • [Email](mailto:antonio.misic77@outlook.com)
+[GitHub](https://github.com/AntonioMisic77) • [Email](mailto:antonio.misic77@outlook.com)
